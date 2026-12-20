@@ -36,6 +36,7 @@
   "name":"Pong",
   "resources":[
     {"id":{"name":"obj_adversario","path":"objects/obj_adversario/obj_adversario.yy",},},
+    {"id":{"name":"obj_bola_2","path":"objects/obj_bola_2/obj_bola_2.yy",},},
     {"id":{"name":"obj_bola","path":"objects/obj_bola/obj_bola.yy",},},
     {"id":{"name":"obj_botao1","path":"objects/obj_botao1/obj_botao1.yy",},},
     {"id":{"name":"obj_botao2","path":"objects/obj_botao2/obj_botao2.yy",},},
