@@ -1,1 +1,1 @@
-room_goto(rm_02)
+room_goto(rm_02);

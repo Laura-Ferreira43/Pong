@@ -1,0 +1,1 @@
+room_goto(room_last); //pq o rm_portal n aparece mds
