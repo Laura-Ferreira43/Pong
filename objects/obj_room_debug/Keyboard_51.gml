@@ -1,0 +1,1 @@
+room_goto(rm_mesmo_lado);
